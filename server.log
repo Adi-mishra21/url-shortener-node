@@ -1,0 +1,6 @@
+[2026-05-02T05:09:48.640Z] Server started on port 300
+[2026-05-02T05:10:21.440Z] GET /serverinfo route accessed
+[2026-05-02T05:10:21.885Z] 404 Not Found - GET /favicon.ico
+[2026-05-02T05:11:36.764Z] GET /serverinfo route accessed
+[2026-05-02T05:11:39.015Z] GET /update route accessed
+[2026-05-02T05:12:34.434Z] GET /serverinfo route accessed
